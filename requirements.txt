@@ -8,3 +8,16 @@ pydantic
 redis
 requests
 tqdm
+
+--faiss-gpu-cu12[fix-cuda]
+--fastapi
+--numpy
+--ollama
+--pypdf
+--python-dotenv
+--rank-bm25
+--regex
+--uvicorn[standard]
+
+--docarray
+--ipykernel

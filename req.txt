@@ -1,0 +1,10 @@
+import requests
+
+url = "https://google.serper.dev/search?q=weather&location=Cali%2C+Valle+del+Cauca%2C+Colombia&gl=co&hl=es&apiKey=997ca08c41caa16b3750e01e0b1a9bd3d799a854"
+
+payload = {}
+headers = {}
+
+response = requests.request("GET", url, headers=headers, data=payload)
+
+print(response.text)

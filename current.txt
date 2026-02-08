@@ -1,0 +1,1 @@
+https://github.com/virtualitems/langchain-course/blob/main/chapters/06-agent-executor.ipynb

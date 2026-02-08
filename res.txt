@@ -1,0 +1,73 @@
+{
+  "searchParameters": {
+    "q": "weather",
+    "gl": "co",
+    "hl": "es",
+    "type": "search",
+    "location": "Cali, Valle del Cauca, Colombia",
+    "engine": "google"
+  },
+  "organic": [
+    {
+      "title": "Cali, Valle del Cauca, Colombia Weather Forecast",
+      "link": "https://www.accuweather.com/en/co/cali/111732/weather-forecast/111732",
+      "snippet": "Hourly Weather · 1 AM 74°. rain drop 20% · 2 AM 72°. rain drop 20% · 3 AM 69°. rain drop 20% · 4 AM 71°. rain drop 20% · 5 AM 72°. rain drop 20% · 6 AM 72°.",
+      "position": 1
+    },
+    {
+      "title": "10 Day Weather-Cali, Valle del Cauca 760008, Colombia",
+      "link": "https://weather.com/weather/tenday/l/Cali+Valle+del+Cauca+Colombia?canonicalCityId=bf8af86e80398ef26fd2c6f377ced3edac1e25356125a3f6fa9cff68b6768a89",
+      "snippet": "Thunderstorms early, then variable clouds overnight with still a chance of showers. Low 61F. Winds NNE at 5 to 10 mph. Chance of rain 90%.",
+      "position": 2
+    },
+    {
+      "title": "Cali, Colombia Weather Conditions",
+      "link": "https://www.wunderground.com/weather/co/cali",
+      "snippet": "Scattered thunderstorms in the evening, then variable clouds overnight with more showers at times. Low 66F. Winds NNE at 5 to 10 mph. Chance of rain 60%.",
+      "position": 3
+    },
+    {
+      "title": "Cali, Valle del Cauca, Colombia Daily Weather",
+      "link": "https://www.accuweather.com/en/co/cali/111732/daily-weather-forecast/111732",
+      "snippet": "Mostly cloudy; a little morning rain followed by a couple of thunderstorms in the afternoon. RealFeel®94°. RealFeel Shade™86°. Max UV Index8.0 (Very High).",
+      "position": 4
+    },
+    {
+      "title": "National and Local Weather Radar, Daily Forecast, Hurricane ...",
+      "link": "https://weather.com/",
+      "snippet": "The Weather Channel and weather.com provide a national and local weather forecast for cities, as well as weather radar, report and hurricane coverage.",
+      "position": 5
+    },
+    {
+      "title": "Cali, Colombia Hourly Weather Forecast",
+      "link": "https://www.wunderground.com/hourly/co/cali",
+      "snippet": "Thunderstorms early, then variable clouds overnight with still a chance of showers. Low 68F. Winds N at 5 to 10 mph. Chance of rain 80%.",
+      "position": 6
+    },
+    {
+      "title": "Tiempo en Cali, Valle del Cauca 760008, Colombia",
+      "link": "https://weather.com/es-US/tiempo/hoy/l/Cali+Valle+del+Cauca+Colombia?canonicalCityId=b74274920d262d807b440620e9748411",
+      "snippet": "El tiempo en Cali, Valle del Cauca 760008, Colombia hoy ; Máx./Min. --/66° ; Viento. 7 mph ; Humedad. 79% ; Punto de rocío. 62° ; Presión. 29.92 in.",
+      "position": 7
+    },
+    {
+      "title": "10 Day Weather-Cali, Valle del Cauca 760008, Colombia",
+      "link": "https://weather.com/weather/tenday/l/Cali+Valle+del+Cauca+Colombia?canonicalCityId=b74274920d262d807b440620e9748411",
+      "snippet": "Cloudy with showers. Low 63F. Winds N at 5 to 10 mph. Chance of rain 60%. Humidity83%. UV Index0 of 11. Moonrise ...",
+      "position": 8
+    },
+    {
+      "title": "Cali Valle Del, CAUCA | Weather Forecasts Now, Live ...",
+      "link": "https://www.weatherbug.com/weather-forecast/now/cali-valle-del-cauca-co",
+      "snippet": "Expect fall-like temperatures in the 70s to lower 80s for the Great Lakes, Northeast, Appalachian Spine and Mid-Atlantic throughout this weekend. Though, the ...",
+      "position": 9
+    },
+    {
+      "title": "10 Day Weather-Cali, Valle del Cauca 760008, Colombia",
+      "link": "https://weather.com/weather/tenday/l/089f81d26817241aeb6f5f91695988fe372d701cf5566ec14a84c6cadd072023",
+      "snippet": "Thunderstorms likely, especially this evening. Low 64F. Winds NNE at 5 to 10 mph. Chance of rain 70%. Humidity85%. UV Index0 ...",
+      "position": 10
+    }
+  ],
+  "credits": 1
+}
